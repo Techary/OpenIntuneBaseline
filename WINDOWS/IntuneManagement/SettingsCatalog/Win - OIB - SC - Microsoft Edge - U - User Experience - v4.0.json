@@ -114,6 +114,11 @@
                   "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
                   "settingValueTemplateReference": null,
                   "value": "[*.]cloud.microsoft"
+                },
+                {
+                  "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                  "settingValueTemplateReference": null,
+                  "value": "hubble.techary.com"
                 }
               ],
               "auditRuleInformation": null,
